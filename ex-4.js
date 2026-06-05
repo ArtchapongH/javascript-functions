@@ -1,2 +1,13 @@
 // Start coding here
-let calculator = {};
+let add = (a, b) => a + b;
+let subtract = (a, b) => a - b;
+let multiply = (a, b) => a * b;
+let divide = (a, b) => a / b;
+let calculator = {
+  add: add,
+  subtract: subtract,
+  multiply: multiply,
+  divide: divide,
+};
+let addResult = calculator.add(10, 20);
+console.log(addResult);
